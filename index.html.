@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE html>
+
+<html lang="tg">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>NURIK SHOP.TJ</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{margin:0;background:#090909;color:white;font-family:Arial,sans-serif}
+
+header{padding:22px;text-align:center;color:#f5c342;font-size:27px;font-weight:bold;border-bottom:1px solid #a87917}
+
+nav{text-align:center;padding:15px;color:#f5c342}
+
+.hero{text-align:center;padding:55px 15px;background:linear-gradient(120deg,#171000,#090909,#302000)}
+
+h1{font-size:38px;color:#f5c342}
+
+.hero p{font-size:18px}
+
+button{background:#f5c342;border:0;border-radius:9px;padding:13px 22px;font-weight:bold;cursor:pointer}
+
+main{max-width:900px;margin:auto;padding:20px}
+
+.card{background:#181818;border:1px solid #a87917;border-radius:15px;padding:20px;margin:15px 0}
+
+input,select{width:100%;padding:13px;margin:8px 0;background:#090909;color:white;border:1px solid #555;border-radius:8px}
+
+footer{text-align:center;padding:25px;color:#aaa}
+
+</style>
+
+</head>
+
+<body>
+
+<header>👑 NURIK SHOP.TJ</header>
+
+<nav>АСОСӢ　 |　 ҲАМАИ БОЗИҲО　 |　 ДАСТГИРӢ</nav>
+
+<section class="hero">
+
+<h1>NURIK SHOP.TJ</h1>
+
+<h2>ONLINE GAME TOP-UP STORE</h2>
+
+<p>Ба дунёи бозиҳо хуш омадед!</p>
+
+<button onclick="document.getElementById('order').scrollIntoView()">ФАРМОИШ ДОДАН</button>
+
+</section>
+
+<main>
+
+<div class="card">
+
+<h2>🔥 FREE FIRE</h2>
+
+<p>110 💎　341 💎　572 💎　1166 💎</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 PUBG MOBILE</h2>
+
+<p>60 UC　325 UC　660 UC　1800 UC</p>
+
+</div>
+
+<div class="card">
+
+<h2>⚔️ MOBILE LEGENDS</h2>
+
+<p>Diamonds</p>
+
+</div>
+
+<div class="card" id="order">
+
+<h2>🛒 ФАРМОИШ</h2>
+
+<label>Бозӣ</label>
+
+<select id="game">
+
+<option>Free Fire</option>
+
+<option>PUBG Mobile</option>
+
+<option>Mobile Legends</option>
+
+</select>
+
+<label>Player ID</label>
+
+<input id="player" placeholder="ID-и бозигар">
+
+<label>Маҷмӯъ</label>
+
+<select id="pack">
+
+<option>110 Diamonds</option>
+
+<option>341 Diamonds</option>
+
+<option>572 Diamonds</option>
+
+<option>1166 Diamonds</option>
+
+</select>
+
+<button onclick="alert('Ин версияи намоишӣ аст. Фармоиши воқеӣ ҳоло фаъол нест.')">ФАРМОИШ</button>
+
+</div>
+
+</main>
+
+<footer>© 2026 NURIK SHOP.TJ</footer>
+
+</body>
+
+</html>
